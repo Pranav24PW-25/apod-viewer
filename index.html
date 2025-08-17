@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>NASA APOD Viewer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>NASA Astronomy Picture of the Day</h1>
+    </header>
+
+    <section id="controls">
+        <label for="datePick">Select Date:</label>
+        <input type="date" id="datePick">
+        <button id="todayBtn">Today</button>
+        <button id="fetchBtn">Fetch</button>
+        <button id="bookmarkBtn">Bookmark</button>
+    </section>
+
+    <main id="apodSection">
+        <h2 id="apodTitle">Title</h2>
+        <div id="mediaContainer">
+            <img id="apodImg" src="" alt="Astronomy Picture" style="display: none;">
+            <iframe id="apodVideo" src="" frameborder="0" allowfullscreen style="display: none;"></iframe>
+        </div>
+        <p id="apodExplanation">Explanation</p>
+        <p id="apodInfo">
+            <small>Date: <span id="apodDate"></span> | Copyright: <span id="apodCopyright"></span></small>
+        </p>
+    </main>
+
+    <section id="favoritesSection">
+        <h2>Favorites</h2>
+        <div id="favoritesContainer"></div>
+    </section>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
